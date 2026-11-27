@@ -1,0 +1,1132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1500" viewBox="0 0 2000 1500" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="2000" height="1500" fill="white"/>
+<rect x="15" y="15" width="1970" height="1470" fill="none" stroke="#000" stroke-width="3"/>
+<rect x="30" y="30" width="470" height="450" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="38" y="48" font-size="14" text-anchor="start" fill="#555" font-weight="bold">1. USB Type-C (живлення 5 В + USB для прошивки)</text>
+<rect x="80" y="110" width="150" height="240" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="80" y="88" font-size="14" text-anchor="start" fill="#000" font-weight="bold">J1</text>
+<text x="80" y="103" font-size="13" text-anchor="start" fill="#000080">USB-C 16P (TYPE-C-31-M-12)</text>
+<line x1="230" y1="140" x2="260" y2="140" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="136" font-size="10" text-anchor="start" fill="#7a0000">A4,A9,B4,B9</text>
+<text x="225" y="144" font-size="12" text-anchor="end" fill="#000080">VBUS</text>
+<line x1="230" y1="170" x2="260" y2="170" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="166" font-size="10" text-anchor="start" fill="#7a0000">A5</text>
+<text x="225" y="174" font-size="12" text-anchor="end" fill="#000080">CC1</text>
+<line x1="230" y1="200" x2="260" y2="200" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="196" font-size="10" text-anchor="start" fill="#7a0000">B5</text>
+<text x="225" y="204" font-size="12" text-anchor="end" fill="#000080">CC2</text>
+<line x1="230" y1="230" x2="260" y2="230" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="226" font-size="10" text-anchor="start" fill="#7a0000">A6,B6</text>
+<text x="225" y="234" font-size="12" text-anchor="end" fill="#000080">D+</text>
+<line x1="230" y1="260" x2="260" y2="260" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="256" font-size="10" text-anchor="start" fill="#7a0000">A7,B7</text>
+<text x="225" y="264" font-size="12" text-anchor="end" fill="#000080">D-</text>
+<line x1="230" y1="290" x2="260" y2="290" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="286" font-size="10" text-anchor="start" fill="#7a0000">A1,A12,B1,B12</text>
+<text x="225" y="294" font-size="12" text-anchor="end" fill="#000080">GND</text>
+<line x1="230" y1="320" x2="260" y2="320" stroke="#7a0000" stroke-width="2"/>
+<text x="233" y="316" font-size="10" text-anchor="start" fill="#7a0000">SH</text>
+<text x="225" y="324" font-size="12" text-anchor="end" fill="#000080">SHIELD</text>
+<polyline points="260,140 400,140" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="400,140 408,131 444.4,131 444.4,149 408,149" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="410" y="144" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBUS</text>
+<polyline points="260,170 450,170" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="450" y1="170" x2="450" y2="190" stroke="#7a0000" stroke-width="2"/>
+<line x1="450" y1="230" x2="450" y2="250" stroke="#7a0000" stroke-width="2"/>
+<rect x="442" y="190" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="464" y="206" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R1</text>
+<text x="464" y="221" font-size="12" text-anchor="start" fill="#000080">5.1k</text>
+<polyline points="450,250 450,400" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="438" y1="400" x2="462" y2="400" stroke="#7a0000" stroke-width="2"/>
+<line x1="442" y1="405" x2="458" y2="405" stroke="#7a0000" stroke-width="2"/>
+<line x1="446" y1="410" x2="454" y2="410" stroke="#7a0000" stroke-width="2"/>
+<polyline points="260,200 390,200" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="390" y1="200" x2="390" y2="220" stroke="#7a0000" stroke-width="2"/>
+<line x1="390" y1="260" x2="390" y2="280" stroke="#7a0000" stroke-width="2"/>
+<rect x="382" y="220" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="404" y="236" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R2</text>
+<text x="404" y="251" font-size="12" text-anchor="start" fill="#000080">5.1k</text>
+<polyline points="390,280 390,400" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="378" y1="400" x2="402" y2="400" stroke="#7a0000" stroke-width="2"/>
+<line x1="382" y1="405" x2="398" y2="405" stroke="#7a0000" stroke-width="2"/>
+<line x1="386" y1="410" x2="394" y2="410" stroke="#7a0000" stroke-width="2"/>
+<polyline points="260,230 285,230" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="285,230 293,221 344.6,221 344.6,239 293,239" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="295" y="234" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">USB_D+</text>
+<polyline points="260,260 285,260" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="285,260 293,251 344.6,251 344.6,269 293,269" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="295" y="264" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">USB_D-</text>
+<polyline points="260,290 280,290 280,400" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="268" y1="400" x2="292" y2="400" stroke="#7a0000" stroke-width="2"/>
+<line x1="272" y1="405" x2="288" y2="405" stroke="#7a0000" stroke-width="2"/>
+<line x1="276" y1="410" x2="284" y2="410" stroke="#7a0000" stroke-width="2"/>
+<polyline points="260,320 280,320" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="280" cy="290" r="4" fill="#006400"/>
+<text x="50" y="455" font-size="11" text-anchor="start" fill="#444">CC1/CC2 → 5.1 кОм на GND: джерело видає 5 В (USB-C Sink)</text>
+<rect x="520" y="30" width="560" height="450" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="528" y="48" font-size="14" text-anchor="start" fill="#555" font-weight="bold">2. Зарядка Li-ion акумулятора</text>
+<rect x="640" y="110" width="150" height="180" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="640" y="88" font-size="14" text-anchor="start" fill="#000" font-weight="bold">U1</text>
+<text x="640" y="103" font-size="13" text-anchor="start" fill="#000080">TP4056 (SOP-8)</text>
+<line x1="610" y1="140" x2="640" y2="140" stroke="#7a0000" stroke-width="2"/>
+<text x="637" y="136" font-size="10" text-anchor="end" fill="#7a0000">4</text>
+<text x="645" y="144" font-size="12" text-anchor="start" fill="#000080">VCC</text>
+<line x1="610" y1="170" x2="640" y2="170" stroke="#7a0000" stroke-width="2"/>
+<text x="637" y="166" font-size="10" text-anchor="end" fill="#7a0000">8</text>
+<text x="645" y="174" font-size="12" text-anchor="start" fill="#000080">CE</text>
+<line x1="610" y1="200" x2="640" y2="200" stroke="#7a0000" stroke-width="2"/>
+<text x="637" y="196" font-size="10" text-anchor="end" fill="#7a0000">1</text>
+<text x="645" y="204" font-size="12" text-anchor="start" fill="#000080">TEMP</text>
+<line x1="610" y1="230" x2="640" y2="230" stroke="#7a0000" stroke-width="2"/>
+<text x="637" y="226" font-size="10" text-anchor="end" fill="#7a0000">3</text>
+<text x="645" y="234" font-size="12" text-anchor="start" fill="#000080">GND</text>
+<line x1="610" y1="260" x2="640" y2="260" stroke="#7a0000" stroke-width="2"/>
+<text x="637" y="256" font-size="10" text-anchor="end" fill="#7a0000">2</text>
+<text x="645" y="264" font-size="12" text-anchor="start" fill="#000080">PROG</text>
+<line x1="790" y1="140" x2="820" y2="140" stroke="#7a0000" stroke-width="2"/>
+<text x="793" y="136" font-size="10" text-anchor="start" fill="#7a0000">5</text>
+<text x="785" y="144" font-size="12" text-anchor="end" fill="#000080">BAT</text>
+<line x1="790" y1="170" x2="820" y2="170" stroke="#7a0000" stroke-width="2"/>
+<text x="793" y="166" font-size="10" text-anchor="start" fill="#7a0000">7</text>
+<text x="785" y="174" font-size="12" text-anchor="end" fill="#000080">~CHRG</text>
+<line x1="790" y1="200" x2="820" y2="200" stroke="#7a0000" stroke-width="2"/>
+<text x="793" y="196" font-size="10" text-anchor="start" fill="#7a0000">6</text>
+<text x="785" y="204" font-size="12" text-anchor="end" fill="#000080">~STDBY</text>
+<polyline points="610,140 570,140" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="610,170 570,170 570,140" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="570" cy="140" r="4" fill="#006400"/>
+<polyline points="570,140 570,85" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="558" y1="85" x2="582" y2="85" stroke="#b00000" stroke-width="3"/>
+<text x="570" y="79" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VBUS</text>
+<polyline points="610,200 545,200 545,420" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="610,230 545,230" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="545" cy="230" r="4" fill="#006400"/>
+<line x1="533" y1="420" x2="557" y2="420" stroke="#7a0000" stroke-width="2"/>
+<line x1="537" y1="425" x2="553" y2="425" stroke="#7a0000" stroke-width="2"/>
+<line x1="541" y1="430" x2="549" y2="430" stroke="#7a0000" stroke-width="2"/>
+<polyline points="610,260 595,260" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="595" y1="260" x2="595" y2="280" stroke="#7a0000" stroke-width="2"/>
+<line x1="595" y1="320" x2="595" y2="340" stroke="#7a0000" stroke-width="2"/>
+<rect x="587" y="280" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="609" y="296" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R3</text>
+<text x="609" y="311" font-size="12" text-anchor="start" fill="#000080">2k</text>
+<polyline points="595,340 595,420" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="583" y1="420" x2="607" y2="420" stroke="#7a0000" stroke-width="2"/>
+<line x1="587" y1="425" x2="603" y2="425" stroke="#7a0000" stroke-width="2"/>
+<line x1="591" y1="430" x2="599" y2="430" stroke="#7a0000" stroke-width="2"/>
+<polyline points="820,140 1010,140" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="900" cy="140" r="4" fill="#006400"/>
+<circle cx="960" cy="140" r="4" fill="#006400"/>
+<polygon points="1010,140 1018,131 1054.4,131 1054.4,149 1018,149" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1020" y="144" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBAT</text>
+<line x1="900" y1="140" x2="900" y2="166" stroke="#7a0000" stroke-width="2"/>
+<line x1="886" y1="166" x2="914" y2="166" stroke="#7a0000" stroke-width="3"/>
+<line x1="886" y1="174" x2="914" y2="174" stroke="#7a0000" stroke-width="3"/>
+<line x1="900" y1="174" x2="900" y2="200" stroke="#7a0000" stroke-width="2"/>
+<text x="918" y="166" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C2</text>
+<text x="918" y="181" font-size="12" text-anchor="start" fill="#000080">10µF</text>
+<polyline points="900,200 900,420" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="888" y1="420" x2="912" y2="420" stroke="#7a0000" stroke-width="2"/>
+<line x1="892" y1="425" x2="908" y2="425" stroke="#7a0000" stroke-width="2"/>
+<line x1="896" y1="430" x2="904" y2="430" stroke="#7a0000" stroke-width="2"/>
+<rect x="990" y="300" width="60" height="90" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="990" y="278" font-size="14" text-anchor="start" fill="#000" font-weight="bold">J2</text>
+<text x="990" y="293" font-size="13" text-anchor="start" fill="#000080">JST-PH 2P</text>
+<line x1="960" y1="330" x2="990" y2="330" stroke="#7a0000" stroke-width="2"/>
+<text x="987" y="326" font-size="10" text-anchor="end" fill="#7a0000">1</text>
+<text x="995" y="334" font-size="12" text-anchor="start" fill="#000080">+</text>
+<line x1="960" y1="360" x2="990" y2="360" stroke="#7a0000" stroke-width="2"/>
+<text x="987" y="356" font-size="10" text-anchor="end" fill="#7a0000">2</text>
+<text x="995" y="364" font-size="12" text-anchor="start" fill="#000080">−</text>
+<polyline points="960,140 960,330" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="960,360 950,360 950,420" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="938" y1="420" x2="962" y2="420" stroke="#7a0000" stroke-width="2"/>
+<line x1="942" y1="425" x2="958" y2="425" stroke="#7a0000" stroke-width="2"/>
+<line x1="946" y1="430" x2="954" y2="430" stroke="#7a0000" stroke-width="2"/>
+<polyline points="820,170 835,170" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="835,170 843,161 879.4,161 879.4,179 843,179" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="845" y="174" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">CHRG</text>
+<polyline points="820,200 835,200" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="835,200 843,191 887.0,191 887.0,209 843,209" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="845" y="204" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">STDBY</text>
+<text x="540" y="455" font-size="11" text-anchor="start" fill="#444">Iзар = 1200 / R3 ≈ 580 мА. TEMP на GND (без NTC).</text>
+<text x="540" y="470" font-size="11" text-anchor="start" fill="#444">Акумулятор 18650 3.7 В — з вбудованою платою захисту.</text>
+<rect x="1100" y="30" width="870" height="450" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="1108" y="48" font-size="14" text-anchor="start" fill="#555" font-weight="bold">3. Автоматичний вибір джерела, вимикач, стабілізатор 3.3 В</text>
+<line x1="1138" y1="250" x2="1162" y2="250" stroke="#b00000" stroke-width="3"/>
+<text x="1150" y="244" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VBUS</text>
+<polyline points="1150,250 1150,270" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1150" y1="270" x2="1150" y2="296" stroke="#7a0000" stroke-width="2"/>
+<line x1="1136" y1="296" x2="1164" y2="296" stroke="#7a0000" stroke-width="3"/>
+<line x1="1136" y1="304" x2="1164" y2="304" stroke="#7a0000" stroke-width="3"/>
+<line x1="1150" y1="304" x2="1150" y2="330" stroke="#7a0000" stroke-width="2"/>
+<text x="1168" y="296" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C1</text>
+<text x="1168" y="311" font-size="12" text-anchor="start" fill="#000080">10µF</text>
+<polyline points="1150,330 1150,350" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1138" y1="350" x2="1162" y2="350" stroke="#7a0000" stroke-width="2"/>
+<line x1="1142" y1="355" x2="1158" y2="355" stroke="#7a0000" stroke-width="2"/>
+<line x1="1146" y1="360" x2="1154" y2="360" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1250,120 1242,111 1205.6,111 1205.6,129 1242,129" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1209.6" y="124" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBUS</text>
+<line x1="1250" y1="120" x2="1288" y2="120" stroke="#7a0000" stroke-width="2"/>
+<line x1="1312" y1="120" x2="1350" y2="120" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1288,108 1288,132 1312,120" fill="#ffd9a0" stroke="#7a0000" stroke-width="2"/>
+<line x1="1312" y1="108" x2="1312" y2="132" stroke="#7a0000" stroke-width="2"/>
+<line x1="1312" y1="108" x2="1317" y2="108" stroke="#7a0000" stroke-width="2"/>
+<line x1="1317" y1="108" x2="1317" y2="112" stroke="#7a0000" stroke-width="2"/>
+<line x1="1312" y1="132" x2="1307" y2="132" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="132" x2="1307" y2="128" stroke="#7a0000" stroke-width="2"/>
+<text x="1300" y="102" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">D3</text>
+<text x="1300" y="148" font-size="12" text-anchor="middle" fill="#000080">SS14</text>
+<polyline points="1350,120 1520,120" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1400" cy="120" r="4" fill="#006400"/>
+<text x="1355" y="112" font-size="13" text-anchor="start" fill="#b00000" font-weight="bold">VSYS</text>
+<line x1="1360" y1="190" x2="1378" y2="190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1378" y1="174" x2="1378" y2="206" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="172" x2="1385" y2="184" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="184" x2="1385" y2="196" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="196" x2="1385" y2="208" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="178" x2="1400" y2="178" stroke="#7a0000" stroke-width="2"/>
+<line x1="1400" y1="178" x2="1400" y2="160" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="202" x2="1400" y2="202" stroke="#7a0000" stroke-width="2"/>
+<line x1="1400" y1="202" x2="1400" y2="220" stroke="#7a0000" stroke-width="2"/>
+<line x1="1385" y1="190" x2="1400" y2="190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1400" y1="190" x2="1400" y2="178" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1400,190 1392,185 1392,195" fill="#7a0000"/>
+<circle cx="1390" cy="190" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1422" y="186" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q1</text>
+<text x="1422" y="201" font-size="12" text-anchor="start" fill="#000080">AO3401 (P)</text>
+<polyline points="1400,120 1400,160" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1400,220 1400,260" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1400,260 1392,251 1355.6,251 1355.6,269 1392,269" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1359.6" y="264" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBAT</text>
+<polyline points="1360,190 1290,190" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1310" cy="190" r="4" fill="#006400"/>
+<polygon points="1290,190 1282,181 1245.6,181 1245.6,199 1282,199" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1249.6" y="194" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBUS</text>
+<line x1="1310" y1="190" x2="1310" y2="210" stroke="#7a0000" stroke-width="2"/>
+<line x1="1310" y1="250" x2="1310" y2="270" stroke="#7a0000" stroke-width="2"/>
+<rect x="1302" y="210" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1324" y="226" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R6</text>
+<text x="1324" y="241" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1310,270 1310,300" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1298" y1="300" x2="1322" y2="300" stroke="#7a0000" stroke-width="2"/>
+<line x1="1302" y1="305" x2="1318" y2="305" stroke="#7a0000" stroke-width="2"/>
+<line x1="1306" y1="310" x2="1314" y2="310" stroke="#7a0000" stroke-width="2"/>
+<line x1="1520" y1="120" x2="1540" y2="120" stroke="#7a0000" stroke-width="2"/>
+<line x1="1580" y1="120" x2="1600" y2="120" stroke="#7a0000" stroke-width="2"/>
+<circle cx="1542" cy="120" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<circle cx="1578" cy="120" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<line x1="1544" y1="118" x2="1578" y2="102" stroke="#7a0000" stroke-width="2"/>
+<text x="1560" y="94" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">SW1</text>
+<text x="1560" y="142" font-size="12" text-anchor="middle" fill="#000080">ON/OFF</text>
+<polyline points="1600,120 1680,120" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1640" cy="120" r="4" fill="#006400"/>
+<circle cx="1660" cy="120" r="4" fill="#006400"/>
+<text x="1606" y="112" font-size="13" text-anchor="start" fill="#b00000" font-weight="bold">VSW</text>
+<rect x="1720" y="90" width="110" height="90" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="1720" y="68" font-size="14" text-anchor="start" fill="#000" font-weight="bold">U2</text>
+<text x="1720" y="83" font-size="13" text-anchor="start" fill="#000080">AP2112K-3.3 (SOT-23-5)</text>
+<line x1="1690" y1="120" x2="1720" y2="120" stroke="#7a0000" stroke-width="2"/>
+<text x="1717" y="116" font-size="10" text-anchor="end" fill="#7a0000">1</text>
+<text x="1725" y="124" font-size="12" text-anchor="start" fill="#000080">VIN</text>
+<line x1="1690" y1="150" x2="1720" y2="150" stroke="#7a0000" stroke-width="2"/>
+<text x="1717" y="146" font-size="10" text-anchor="end" fill="#7a0000">3</text>
+<text x="1725" y="154" font-size="12" text-anchor="start" fill="#000080">EN</text>
+<line x1="1830" y1="120" x2="1860" y2="120" stroke="#7a0000" stroke-width="2"/>
+<text x="1833" y="116" font-size="10" text-anchor="start" fill="#7a0000">5</text>
+<text x="1825" y="124" font-size="12" text-anchor="end" fill="#000080">VOUT</text>
+<line x1="1830" y1="150" x2="1860" y2="150" stroke="#7a0000" stroke-width="2"/>
+<text x="1833" y="146" font-size="10" text-anchor="start" fill="#7a0000">4</text>
+<text x="1825" y="154" font-size="12" text-anchor="end" fill="#000080">NC</text>
+<line x1="1775.0" y1="180" x2="1775.0" y2="210" stroke="#7a0000" stroke-width="2"/>
+<text x="1779.0" y="202" font-size="10" text-anchor="start" fill="#7a0000">2</text>
+<text x="1775.0" y="174" font-size="12" text-anchor="middle" fill="#000080">GND</text>
+<polyline points="1680,120 1690,120" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1690,150 1660,150 1660,120" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1640,120 1640,250" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1640" y1="250" x2="1640" y2="276" stroke="#7a0000" stroke-width="2"/>
+<line x1="1626" y1="276" x2="1654" y2="276" stroke="#7a0000" stroke-width="3"/>
+<line x1="1626" y1="284" x2="1654" y2="284" stroke="#7a0000" stroke-width="3"/>
+<line x1="1640" y1="284" x2="1640" y2="310" stroke="#7a0000" stroke-width="2"/>
+<text x="1658" y="276" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C3</text>
+<text x="1658" y="291" font-size="12" text-anchor="start" fill="#000080">1µF</text>
+<polyline points="1640,310 1640,340" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1628" y1="340" x2="1652" y2="340" stroke="#7a0000" stroke-width="2"/>
+<line x1="1632" y1="345" x2="1648" y2="345" stroke="#7a0000" stroke-width="2"/>
+<line x1="1636" y1="350" x2="1644" y2="350" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1775.0,210 1775.0,340" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1763.0" y1="340" x2="1787.0" y2="340" stroke="#7a0000" stroke-width="2"/>
+<line x1="1767.0" y1="345" x2="1783.0" y2="345" stroke="#7a0000" stroke-width="2"/>
+<line x1="1771.0" y1="350" x2="1779.0" y2="350" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1860,120 1930,120" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1900" cy="120" r="4" fill="#006400"/>
+<line x1="1918" y1="80" x2="1942" y2="80" stroke="#b00000" stroke-width="3"/>
+<text x="1930" y="74" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="1930,80 1930,120" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1900,120 1900,200" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1900" y1="200" x2="1900" y2="226" stroke="#7a0000" stroke-width="2"/>
+<line x1="1886" y1="226" x2="1914" y2="226" stroke="#7a0000" stroke-width="3"/>
+<line x1="1886" y1="234" x2="1914" y2="234" stroke="#7a0000" stroke-width="3"/>
+<line x1="1900" y1="234" x2="1900" y2="260" stroke="#7a0000" stroke-width="2"/>
+<text x="1918" y="226" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C4</text>
+<text x="1918" y="241" font-size="12" text-anchor="start" fill="#000080">10µF</text>
+<polyline points="1900,260 1900,340" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1888" y1="340" x2="1912" y2="340" stroke="#7a0000" stroke-width="2"/>
+<line x1="1892" y1="345" x2="1908" y2="345" stroke="#7a0000" stroke-width="2"/>
+<line x1="1896" y1="350" x2="1904" y2="350" stroke="#7a0000" stroke-width="2"/>
+<text x="1864" y="154" font-size="14" text-anchor="start" fill="#c00">×</text>
+<line x1="1458" y1="235" x2="1482" y2="235" stroke="#b00000" stroke-width="3"/>
+<text x="1470" y="229" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VBUS</text>
+<polyline points="1470,235 1470,240" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1470" y1="240" x2="1470" y2="260" stroke="#7a0000" stroke-width="2"/>
+<line x1="1470" y1="300" x2="1470" y2="320" stroke="#7a0000" stroke-width="2"/>
+<rect x="1462" y="260" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1484" y="276" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R4</text>
+<text x="1484" y="291" font-size="12" text-anchor="start" fill="#000080">1k</text>
+<line x1="1470" y1="320" x2="1470" y2="345" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1458,345 1482,345 1470,370" fill="#ff8080" stroke="#7a0000" stroke-width="2"/>
+<line x1="1458" y1="370" x2="1482" y2="370" stroke="#7a0000" stroke-width="2"/>
+<line x1="1470" y1="370" x2="1470" y2="400" stroke="#7a0000" stroke-width="2"/>
+<line x1="1482" y1="348" x2="1492" y2="340" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1492,340 1486,341 1490,345" fill="#7a0000"/>
+<line x1="1482" y1="360" x2="1492" y2="352" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1492,352 1486,353 1490,357" fill="#7a0000"/>
+<text x="1496" y="366" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D1</text>
+<text x="1496" y="381" font-size="12" text-anchor="start" fill="#000080">черв.</text>
+<polyline points="1470,400 1470,410" fill="none" stroke="#006400" stroke-width="2"/>
+<text x="1470" y="425" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">CHRG</text>
+<line x1="1548" y1="235" x2="1572" y2="235" stroke="#b00000" stroke-width="3"/>
+<text x="1560" y="229" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VBUS</text>
+<polyline points="1560,235 1560,240" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1560" y1="240" x2="1560" y2="260" stroke="#7a0000" stroke-width="2"/>
+<line x1="1560" y1="300" x2="1560" y2="320" stroke="#7a0000" stroke-width="2"/>
+<rect x="1552" y="260" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1574" y="276" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R5</text>
+<text x="1574" y="291" font-size="12" text-anchor="start" fill="#000080">1k</text>
+<line x1="1560" y1="320" x2="1560" y2="345" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1548,345 1572,345 1560,370" fill="#80ff80" stroke="#7a0000" stroke-width="2"/>
+<line x1="1548" y1="370" x2="1572" y2="370" stroke="#7a0000" stroke-width="2"/>
+<line x1="1560" y1="370" x2="1560" y2="400" stroke="#7a0000" stroke-width="2"/>
+<line x1="1572" y1="348" x2="1582" y2="340" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1582,340 1576,341 1580,345" fill="#7a0000"/>
+<line x1="1572" y1="360" x2="1582" y2="352" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1582,352 1576,353 1580,357" fill="#7a0000"/>
+<text x="1586" y="366" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D2</text>
+<text x="1586" y="381" font-size="12" text-anchor="start" fill="#000080">зел.</text>
+<polyline points="1560,400 1560,410" fill="none" stroke="#006400" stroke-width="2"/>
+<text x="1560" y="425" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">STDBY</text>
+<text x="1120" y="455" font-size="11" text-anchor="start" fill="#444">Є USB: Q1 закритий, живлення від VBUS через D3.</text>
+<text x="1120" y="470" font-size="11" text-anchor="start" fill="#444">Нема USB: Q1 відкритий (R6 тягне затвор на GND), живлення від акумулятора.</text>
+<rect x="30" y="500" width="800" height="830" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="38" y="518" font-size="14" text-anchor="start" fill="#555" font-weight="bold">4. Мікроконтролер ESP32-C3-MINI-1 (Wi-Fi/BLE, вбудований USB-JTAG)</text>
+<rect x="300" y="580" width="260" height="330" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="300" y="558" font-size="14" text-anchor="start" fill="#000" font-weight="bold">U3</text>
+<text x="300" y="573" font-size="13" text-anchor="start" fill="#000080">ESP32-C3-MINI-1-N4</text>
+<line x1="270" y1="610" x2="300" y2="610" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="606" font-size="10" text-anchor="end" fill="#7a0000">3</text>
+<text x="305" y="614" font-size="12" text-anchor="start" fill="#000080">3V3</text>
+<line x1="270" y1="640" x2="300" y2="640" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="636" font-size="10" text-anchor="end" fill="#7a0000">8</text>
+<text x="305" y="644" font-size="12" text-anchor="start" fill="#000080">EN</text>
+<line x1="270" y1="670" x2="300" y2="670" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="666" font-size="10" text-anchor="end" fill="#7a0000">23</text>
+<text x="305" y="674" font-size="12" text-anchor="start" fill="#000080">IO9/BOOT</text>
+<line x1="270" y1="700" x2="300" y2="700" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="696" font-size="10" text-anchor="end" fill="#7a0000">22</text>
+<text x="305" y="704" font-size="12" text-anchor="start" fill="#000080">IO8</text>
+<line x1="270" y1="730" x2="300" y2="730" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="726" font-size="10" text-anchor="end" fill="#7a0000">5</text>
+<text x="305" y="734" font-size="12" text-anchor="start" fill="#000080">IO2</text>
+<line x1="270" y1="760" x2="300" y2="760" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="756" font-size="10" text-anchor="end" fill="#7a0000">30</text>
+<text x="305" y="764" font-size="12" text-anchor="start" fill="#000080">IO20/RXD0</text>
+<line x1="270" y1="790" x2="300" y2="790" stroke="#7a0000" stroke-width="2"/>
+<text x="297" y="786" font-size="10" text-anchor="end" fill="#7a0000">31</text>
+<text x="305" y="794" font-size="12" text-anchor="start" fill="#000080">IO21/TXD0</text>
+<line x1="560" y1="610" x2="590" y2="610" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="606" font-size="10" text-anchor="start" fill="#7a0000">12</text>
+<text x="555" y="614" font-size="12" text-anchor="end" fill="#000080">IO0/ADC1_0</text>
+<line x1="560" y1="640" x2="590" y2="640" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="636" font-size="10" text-anchor="start" fill="#7a0000">13</text>
+<text x="555" y="644" font-size="12" text-anchor="end" fill="#000080">IO1/ADC1_1</text>
+<line x1="560" y1="670" x2="590" y2="670" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="666" font-size="10" text-anchor="start" fill="#7a0000">6</text>
+<text x="555" y="674" font-size="12" text-anchor="end" fill="#000080">IO3</text>
+<line x1="560" y1="700" x2="590" y2="700" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="696" font-size="10" text-anchor="start" fill="#7a0000">18</text>
+<text x="555" y="704" font-size="12" text-anchor="end" fill="#000080">IO4</text>
+<line x1="560" y1="730" x2="590" y2="730" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="726" font-size="10" text-anchor="start" fill="#7a0000">19</text>
+<text x="555" y="734" font-size="12" text-anchor="end" fill="#000080">IO5</text>
+<line x1="560" y1="760" x2="590" y2="760" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="756" font-size="10" text-anchor="start" fill="#7a0000">20</text>
+<text x="555" y="764" font-size="12" text-anchor="end" fill="#000080">IO6</text>
+<line x1="560" y1="790" x2="590" y2="790" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="786" font-size="10" text-anchor="start" fill="#7a0000">21</text>
+<text x="555" y="794" font-size="12" text-anchor="end" fill="#000080">IO7</text>
+<line x1="560" y1="820" x2="590" y2="820" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="816" font-size="10" text-anchor="start" fill="#7a0000">16</text>
+<text x="555" y="824" font-size="12" text-anchor="end" fill="#000080">IO10</text>
+<line x1="560" y1="850" x2="590" y2="850" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="846" font-size="10" text-anchor="start" fill="#7a0000">26</text>
+<text x="555" y="854" font-size="12" text-anchor="end" fill="#000080">IO18/USB_D-</text>
+<line x1="560" y1="880" x2="590" y2="880" stroke="#7a0000" stroke-width="2"/>
+<text x="563" y="876" font-size="10" text-anchor="start" fill="#7a0000">27</text>
+<text x="555" y="884" font-size="12" text-anchor="end" fill="#000080">IO19/USB_D+</text>
+<line x1="430.0" y1="910" x2="430.0" y2="940" stroke="#7a0000" stroke-width="2"/>
+<text x="434.0" y="932" font-size="10" text-anchor="start" fill="#7a0000">1,2,11,14,36–53</text>
+<text x="430.0" y="904" font-size="12" text-anchor="middle" fill="#000080">GND</text>
+<polyline points="590,610 610,610" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,610 618,601 677.2,601 677.2,619 618,619" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="614" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LDR_ADC</text>
+<polyline points="590,640 610,640" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,640 618,631 684.8,631 684.8,649 618,649" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="644" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">VBAT_ADC</text>
+<polyline points="590,670 610,670" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,670 618,661 654.4,661 654.4,679 618,679" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="674" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED1</text>
+<polyline points="590,700 610,700" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,700 618,691 654.4,691 654.4,709 618,709" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="704" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED2</text>
+<polyline points="590,730 610,730" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,730 618,721 654.4,721 654.4,739 618,739" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="734" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED3</text>
+<polyline points="590,760 610,760" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,760 618,751 654.4,751 654.4,769 618,769" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="764" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED4</text>
+<polyline points="590,790 610,790" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,790 618,781 654.4,781 654.4,799 618,799" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="794" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED5</text>
+<polyline points="590,820 610,820" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,820 618,811 654.4,811 654.4,829 618,829" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="824" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED6</text>
+<polyline points="590,850 610,850" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,850 618,841 669.6,841 669.6,859 618,859" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="854" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">USB_D-</text>
+<polyline points="590,880 610,880" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="610,880 618,871 669.6,871 669.6,889 618,889" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="620" y="884" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">USB_D+</text>
+<polyline points="270,610 250,610" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,610 242,601 205.6,601 205.6,619 242,619" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="209.6" y="614" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">+3V3</text>
+<polyline points="270,640 250,640" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,640 242,631 220.8,631 220.8,649 242,649" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="224.8" y="644" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">EN</text>
+<polyline points="270,670 250,670" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,670 242,661 205.6,661 205.6,679 242,679" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="209.6" y="674" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">BOOT</text>
+<polyline points="270,700 250,700" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,700 242,691 213.2,691 213.2,709 242,709" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="217.2" y="704" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">IO8</text>
+<polyline points="270,730 250,730" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,730 242,721 213.2,721 213.2,739 242,739" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="217.2" y="734" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">IO2</text>
+<polyline points="270,760 250,760" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,760 242,751 205.6,751 205.6,769 242,769" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="209.6" y="764" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">RXD0</text>
+<polyline points="270,790 250,790" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="250,790 242,781 205.6,781 205.6,799 242,799" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="209.6" y="794" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">TXD0</text>
+<polyline points="430.0,940 430.0,950" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="418.0" y1="950" x2="442.0" y2="950" stroke="#7a0000" stroke-width="2"/>
+<line x1="422.0" y1="955" x2="438.0" y2="955" stroke="#7a0000" stroke-width="2"/>
+<line x1="426.0" y1="960" x2="434.0" y2="960" stroke="#7a0000" stroke-width="2"/>
+<text x="45" y="1070" font-size="12" text-anchor="start" fill="#555" font-weight="bold">Розв'язка живлення, скидання, BOOT, підтяжки, UART</text>
+<line x1="58" y1="1100" x2="82" y2="1100" stroke="#b00000" stroke-width="3"/>
+<text x="70" y="1094" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="70,1100 70,1120 130,1120" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="70" cy="1120" r="4" fill="#006400"/>
+<line x1="70" y1="1120" x2="70" y2="1146" stroke="#7a0000" stroke-width="2"/>
+<line x1="56" y1="1146" x2="84" y2="1146" stroke="#7a0000" stroke-width="3"/>
+<line x1="56" y1="1154" x2="84" y2="1154" stroke="#7a0000" stroke-width="3"/>
+<line x1="70" y1="1154" x2="70" y2="1180" stroke="#7a0000" stroke-width="2"/>
+<text x="88" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C5</text>
+<text x="88" y="1161" font-size="12" text-anchor="start" fill="#000080">10µF</text>
+<polyline points="70,1180 70,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="58" y1="1280" x2="82" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="62" y1="1285" x2="78" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="66" y1="1290" x2="74" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="130" y1="1120" x2="130" y2="1146" stroke="#7a0000" stroke-width="2"/>
+<line x1="116" y1="1146" x2="144" y2="1146" stroke="#7a0000" stroke-width="3"/>
+<line x1="116" y1="1154" x2="144" y2="1154" stroke="#7a0000" stroke-width="3"/>
+<line x1="130" y1="1154" x2="130" y2="1180" stroke="#7a0000" stroke-width="2"/>
+<text x="148" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C6</text>
+<text x="148" y="1161" font-size="12" text-anchor="start" fill="#000080">100nF</text>
+<polyline points="130,1180 130,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="118" y1="1280" x2="142" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="122" y1="1285" x2="138" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="126" y1="1290" x2="134" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="248" y1="1100" x2="272" y2="1100" stroke="#b00000" stroke-width="3"/>
+<text x="260" y="1094" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="260,1100 260,1110" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="260" y1="1110" x2="260" y2="1130" stroke="#7a0000" stroke-width="2"/>
+<line x1="260" y1="1170" x2="260" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="252" y="1130" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="274" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R7</text>
+<text x="274" y="1161" font-size="12" text-anchor="start" fill="#000080">10k</text>
+<polyline points="260,1190 260,1205" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="260" cy="1205" r="4" fill="#006400"/>
+<polygon points="250,1205 242,1196 220.8,1196 220.8,1214 242,1214" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="224.8" y="1209" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">EN</text>
+<polyline points="260,1205 250,1205" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="260,1205 260,1215" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="260" y1="1215" x2="260" y2="1241" stroke="#7a0000" stroke-width="2"/>
+<line x1="246" y1="1241" x2="274" y2="1241" stroke="#7a0000" stroke-width="3"/>
+<line x1="246" y1="1249" x2="274" y2="1249" stroke="#7a0000" stroke-width="3"/>
+<line x1="260" y1="1249" x2="260" y2="1275" stroke="#7a0000" stroke-width="2"/>
+<text x="278" y="1241" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C7</text>
+<text x="278" y="1256" font-size="12" text-anchor="start" fill="#000080">1µF</text>
+<polyline points="260,1275 260,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="248" y1="1280" x2="272" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="252" y1="1285" x2="268" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="256" y1="1290" x2="264" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<polyline points="260,1205 320,1205" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="320" y1="1205" x2="320" y2="1225" stroke="#7a0000" stroke-width="2"/>
+<line x1="320" y1="1245" x2="320" y2="1265" stroke="#7a0000" stroke-width="2"/>
+<circle cx="320" cy="1227" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<circle cx="320" cy="1243" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<line x1="306" y1="1225" x2="306" y2="1245" stroke="#7a0000" stroke-width="2"/>
+<line x1="306" y1="1235" x2="296" y2="1235" stroke="#7a0000" stroke-width="2"/>
+<text x="330" y="1231" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">SW3</text>
+<text x="330" y="1246" font-size="12" text-anchor="start" fill="#000080">RESET</text>
+<polyline points="320,1265 320,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="308" y1="1280" x2="332" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="312" y1="1285" x2="328" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="316" y1="1290" x2="324" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="428" y1="1100" x2="452" y2="1100" stroke="#b00000" stroke-width="3"/>
+<text x="440" y="1094" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="440,1100 440,1110" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="440" y1="1110" x2="440" y2="1130" stroke="#7a0000" stroke-width="2"/>
+<line x1="440" y1="1170" x2="440" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="432" y="1130" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="454" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R8</text>
+<text x="454" y="1161" font-size="12" text-anchor="start" fill="#000080">10k</text>
+<polyline points="440,1190 440,1205" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="440" cy="1205" r="4" fill="#006400"/>
+<polyline points="440,1205 430,1205" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="430,1205 422,1196 385.6,1196 385.6,1214 422,1214" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="389.6" y="1209" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">BOOT</text>
+<line x1="440" y1="1205" x2="440" y2="1225" stroke="#7a0000" stroke-width="2"/>
+<line x1="440" y1="1245" x2="440" y2="1265" stroke="#7a0000" stroke-width="2"/>
+<circle cx="440" cy="1227" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<circle cx="440" cy="1243" r="3" fill="white" stroke="#7a0000" stroke-width="2"/>
+<line x1="426" y1="1225" x2="426" y2="1245" stroke="#7a0000" stroke-width="2"/>
+<line x1="426" y1="1235" x2="416" y2="1235" stroke="#7a0000" stroke-width="2"/>
+<text x="450" y="1231" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">SW2</text>
+<text x="450" y="1246" font-size="12" text-anchor="start" fill="#000080">BOOT / режим</text>
+<polyline points="440,1265 440,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="428" y1="1280" x2="452" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="432" y1="1285" x2="448" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="436" y1="1290" x2="444" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="553" y1="1100" x2="577" y2="1100" stroke="#b00000" stroke-width="3"/>
+<text x="565" y="1094" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="565,1100 565,1110" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="565" y1="1110" x2="565" y2="1130" stroke="#7a0000" stroke-width="2"/>
+<line x1="565" y1="1170" x2="565" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="557" y="1130" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="579" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R9</text>
+<text x="579" y="1161" font-size="12" text-anchor="start" fill="#000080">10k</text>
+<polyline points="565,1190 565,1230" fill="none" stroke="#006400" stroke-width="2"/>
+<text x="565" y="1246" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">IO8</text>
+<line x1="613" y1="1100" x2="637" y2="1100" stroke="#b00000" stroke-width="3"/>
+<text x="625" y="1094" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="625,1100 625,1110" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="625" y1="1110" x2="625" y2="1130" stroke="#7a0000" stroke-width="2"/>
+<line x1="625" y1="1170" x2="625" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="617" y="1130" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="639" y="1146" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R10</text>
+<text x="639" y="1161" font-size="12" text-anchor="start" fill="#000080">10k</text>
+<polyline points="625,1190 625,1230" fill="none" stroke="#006400" stroke-width="2"/>
+<text x="625" y="1246" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">IO2</text>
+<rect x="770" y="1120" width="50" height="130" fill="#ffffcc" stroke="#7a0000" stroke-width="2"/>
+<text x="770" y="1098" font-size="14" text-anchor="start" fill="#000" font-weight="bold">J3</text>
+<text x="770" y="1113" font-size="13" text-anchor="start" fill="#000080">UART 4P</text>
+<line x1="740" y1="1146" x2="770" y2="1146" stroke="#7a0000" stroke-width="2"/>
+<text x="767" y="1142" font-size="10" text-anchor="end" fill="#7a0000">1</text>
+<text x="775" y="1150" font-size="12" text-anchor="start" fill="#000080">+3V3</text>
+<line x1="740" y1="1172" x2="770" y2="1172" stroke="#7a0000" stroke-width="2"/>
+<text x="767" y="1168" font-size="10" text-anchor="end" fill="#7a0000">2</text>
+<text x="775" y="1176" font-size="12" text-anchor="start" fill="#000080">TX</text>
+<line x1="740" y1="1198" x2="770" y2="1198" stroke="#7a0000" stroke-width="2"/>
+<text x="767" y="1194" font-size="10" text-anchor="end" fill="#7a0000">3</text>
+<text x="775" y="1202" font-size="12" text-anchor="start" fill="#000080">RX</text>
+<line x1="740" y1="1224" x2="770" y2="1224" stroke="#7a0000" stroke-width="2"/>
+<text x="767" y="1220" font-size="10" text-anchor="end" fill="#7a0000">4</text>
+<text x="775" y="1228" font-size="12" text-anchor="start" fill="#000080">GND</text>
+<polyline points="740,1146 730,1146" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="730,1146 722,1137 685.6,1137 685.6,1155 722,1155" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="689.6" y="1150" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">+3V3</text>
+<polyline points="740,1172 730,1172" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="730,1172 722,1163 685.6,1163 685.6,1181 722,1181" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="689.6" y="1176" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">TXD0</text>
+<polyline points="740,1198 730,1198" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="730,1198 722,1189 685.6,1189 685.6,1207 722,1207" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="689.6" y="1202" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">RXD0</text>
+<polyline points="740,1224 730,1224 730,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="718" y1="1280" x2="742" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="722" y1="1285" x2="738" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="726" y1="1290" x2="734" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<text x="45" y="1315" font-size="11" text-anchor="start" fill="#444">IO8, IO2 — strapping-піни (підтягнуті до 3.3 В). BOOT (IO9) також кнопка зміни режиму. Прошивка через USB-C (USB Serial/JTAG).</text>
+<rect x="850" y="500" width="250" height="830" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="858" y="518" font-size="14" text-anchor="start" fill="#555" font-weight="bold">5. Датчики</text>
+<text x="860" y="545" font-size="12" text-anchor="start" fill="#555" font-weight="bold">Освітленість</text>
+<line x1="918" y1="580" x2="942" y2="580" stroke="#b00000" stroke-width="3"/>
+<text x="930" y="574" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">+3V3</text>
+<polyline points="930,580 930,590" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="930" y1="590" x2="930" y2="610" stroke="#7a0000" stroke-width="2"/>
+<line x1="930" y1="650" x2="930" y2="670" stroke="#7a0000" stroke-width="2"/>
+<rect x="922" y="610" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="944" y="626" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R11</text>
+<text x="944" y="641" font-size="12" text-anchor="start" fill="#000080">10k</text>
+<polyline points="930,670 930,690" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="930" cy="690" r="4" fill="#006400"/>
+<polyline points="930,690 1000,690" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1000,690 1010,690" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="930" y1="690" x2="930" y2="710" stroke="#7a0000" stroke-width="2"/>
+<line x1="930" y1="750" x2="930" y2="770" stroke="#7a0000" stroke-width="2"/>
+<rect x="922" y="710" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="944" y="726" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">LDR1</text>
+<text x="944" y="741" font-size="12" text-anchor="start" fill="#000080">GL5528</text>
+<circle cx="930" cy="730" r="26" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<line x1="890" y1="702" x2="906" y2="714" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="906,714 899,712 903,707" fill="#7a0000"/>
+<line x1="890" y1="716" x2="906" y2="728" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="906,728 899,726 903,721" fill="#7a0000"/>
+<polyline points="930,770 930,800" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="918" y1="800" x2="942" y2="800" stroke="#7a0000" stroke-width="2"/>
+<line x1="922" y1="805" x2="938" y2="805" stroke="#7a0000" stroke-width="2"/>
+<line x1="926" y1="810" x2="934" y2="810" stroke="#7a0000" stroke-width="2"/>
+<circle cx="1000" cy="690" r="4" fill="#006400"/>
+<line x1="1000" y1="700" x2="1000" y2="726" stroke="#7a0000" stroke-width="2"/>
+<line x1="986" y1="726" x2="1014" y2="726" stroke="#7a0000" stroke-width="3"/>
+<line x1="986" y1="734" x2="1014" y2="734" stroke="#7a0000" stroke-width="3"/>
+<line x1="1000" y1="734" x2="1000" y2="760" stroke="#7a0000" stroke-width="2"/>
+<text x="1018" y="726" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C8</text>
+<text x="1018" y="741" font-size="12" text-anchor="start" fill="#000080">100nF</text>
+<polyline points="1000,690 1000,700" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1000,760 1000,800" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="988" y1="800" x2="1012" y2="800" stroke="#7a0000" stroke-width="2"/>
+<line x1="992" y1="805" x2="1008" y2="805" stroke="#7a0000" stroke-width="2"/>
+<line x1="996" y1="810" x2="1004" y2="810" stroke="#7a0000" stroke-width="2"/>
+<text x="1000" y="680" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">LDR_ADC</text>
+<text x="860" y="840" font-size="11" text-anchor="start" fill="#444">Темно → R(LDR)↑ → U↑</text>
+<text x="860" y="900" font-size="12" text-anchor="start" fill="#555" font-weight="bold">Напруга акумулятора</text>
+<line x1="918" y1="940" x2="942" y2="940" stroke="#b00000" stroke-width="3"/>
+<text x="930" y="934" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VBAT</text>
+<polyline points="930,940 930,950" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="930" y1="950" x2="930" y2="970" stroke="#7a0000" stroke-width="2"/>
+<line x1="930" y1="1010" x2="930" y2="1030" stroke="#7a0000" stroke-width="2"/>
+<rect x="922" y="970" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="944" y="986" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R12</text>
+<text x="944" y="1001" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="930,1030 930,1050" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="930" cy="1050" r="4" fill="#006400"/>
+<line x1="930" y1="1050" x2="930" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<line x1="930" y1="1110" x2="930" y2="1130" stroke="#7a0000" stroke-width="2"/>
+<rect x="922" y="1070" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="944" y="1086" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R13</text>
+<text x="944" y="1101" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="930,1130 930,1160" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="918" y1="1160" x2="942" y2="1160" stroke="#7a0000" stroke-width="2"/>
+<line x1="922" y1="1165" x2="938" y2="1165" stroke="#7a0000" stroke-width="2"/>
+<line x1="926" y1="1170" x2="934" y2="1170" stroke="#7a0000" stroke-width="2"/>
+<polyline points="930,1050 1000,1050" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1000" y1="1060" x2="1000" y2="1086" stroke="#7a0000" stroke-width="2"/>
+<line x1="986" y1="1086" x2="1014" y2="1086" stroke="#7a0000" stroke-width="3"/>
+<line x1="986" y1="1094" x2="1014" y2="1094" stroke="#7a0000" stroke-width="3"/>
+<line x1="1000" y1="1094" x2="1000" y2="1120" stroke="#7a0000" stroke-width="2"/>
+<text x="1018" y="1086" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">C9</text>
+<text x="1018" y="1101" font-size="12" text-anchor="start" fill="#000080">100nF</text>
+<polyline points="1000,1050 1000,1060" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1000,1120 1000,1160" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="988" y1="1160" x2="1012" y2="1160" stroke="#7a0000" stroke-width="2"/>
+<line x1="992" y1="1165" x2="1008" y2="1165" stroke="#7a0000" stroke-width="2"/>
+<line x1="996" y1="1170" x2="1004" y2="1170" stroke="#7a0000" stroke-width="2"/>
+<circle cx="1000" cy="1050" r="4" fill="#006400"/>
+<text x="1000" y="1040" font-size="12" text-anchor="middle" fill="#604000" font-weight="bold">VBAT_ADC</text>
+<text x="860" y="1200" font-size="11" text-anchor="start" fill="#444">U_ADC = VBAT / 2</text>
+<text x="860" y="1218" font-size="11" text-anchor="start" fill="#444">(4.2 В → 2.1 В)</text>
+<rect x="1120" y="500" width="850" height="830" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="1128" y="518" font-size="14" text-anchor="start" fill="#555" font-weight="bold">6. Гірлянда: 6 ШІМ-каналів × 2 світлодіоди (12 LED)</text>
+<line x1="1310" y1="555" x2="1334" y2="555" stroke="#b00000" stroke-width="3"/>
+<text x="1322" y="549" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1322,555 1322,565" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1290,565 1355,565" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1322" cy="565" r="4" fill="#006400"/>
+<line x1="1290" y1="565" x2="1290" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1290" y1="625" x2="1290" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1282" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1304" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R14</text>
+<text x="1304" y="616" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1290" y1="645" x2="1290" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1278,670 1302,670 1290,695" fill="#ff8080" stroke="#7a0000" stroke-width="2"/>
+<line x1="1278" y1="695" x2="1302" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1290" y1="695" x2="1290" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1302" y1="673" x2="1312" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1312,665 1306,666 1310,670" fill="#7a0000"/>
+<line x1="1302" y1="685" x2="1312" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1312,677 1306,678 1310,682" fill="#7a0000"/>
+<text x="1316" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D4</text>
+<text x="1316" y="706" font-size="12" text-anchor="start" fill="#000080">черв.</text>
+<polyline points="1290,725 1290,740" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1355" y1="565" x2="1355" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1355" y1="625" x2="1355" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1347" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1369" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R15</text>
+<text x="1369" y="616" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1355" y1="645" x2="1355" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1343,670 1367,670 1355,695" fill="#ff8080" stroke="#7a0000" stroke-width="2"/>
+<line x1="1343" y1="695" x2="1367" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1355" y1="695" x2="1355" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1367" y1="673" x2="1377" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1377,665 1371,666 1375,670" fill="#7a0000"/>
+<line x1="1367" y1="685" x2="1377" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1377,677 1371,678 1375,682" fill="#7a0000"/>
+<text x="1381" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D5</text>
+<text x="1381" y="706" font-size="12" text-anchor="start" fill="#000080">черв.</text>
+<polyline points="1355,725 1355,740" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1290,740 1355,740" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1322" cy="740" r="4" fill="#006400"/>
+<line x1="1282" y1="790" x2="1300" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1300" y1="774" x2="1300" y2="806" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="772" x2="1307" y2="784" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="784" x2="1307" y2="796" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="796" x2="1307" y2="808" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="778" x2="1322" y2="778" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="778" x2="1322" y2="760" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="802" x2="1322" y2="802" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="802" x2="1322" y2="820" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="790" x2="1322" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="790" x2="1322" y2="802" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1307,790 1315,785 1315,795" fill="#7a0000"/>
+<circle cx="1312" cy="790" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1344" y="786" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q2</text>
+<text x="1344" y="801" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1322,740 1322,760" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1322,820 1322,850" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1310" y1="850" x2="1334" y2="850" stroke="#7a0000" stroke-width="2"/>
+<line x1="1314" y1="855" x2="1330" y2="855" stroke="#7a0000" stroke-width="2"/>
+<line x1="1318" y1="860" x2="1326" y2="860" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1282,790 1272,790" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1272" cy="790" r="4" fill="#006400"/>
+<line x1="1272" y1="790" x2="1272" y2="810" stroke="#7a0000" stroke-width="2"/>
+<line x1="1272" y1="850" x2="1272" y2="870" stroke="#7a0000" stroke-width="2"/>
+<rect x="1264" y="810" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1286" y="826" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R17</text>
+<text x="1286" y="841" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1272,870 1272,880" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1260" y1="880" x2="1284" y2="880" stroke="#7a0000" stroke-width="2"/>
+<line x1="1264" y1="885" x2="1280" y2="885" stroke="#7a0000" stroke-width="2"/>
+<line x1="1268" y1="890" x2="1276" y2="890" stroke="#7a0000" stroke-width="2"/>
+<line x1="1192" y1="790" x2="1212" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1252" y1="790" x2="1272" y2="790" stroke="#7a0000" stroke-width="2"/>
+<rect x="1212" y="782" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1232" y="776" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R16</text>
+<text x="1232" y="814" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1192,790 1182,790" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1182,790 1174,781 1137.6,781 1137.6,799 1174,799" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1141.6" y="794" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED1</text>
+<line x1="1590" y1="555" x2="1614" y2="555" stroke="#b00000" stroke-width="3"/>
+<text x="1602" y="549" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1602,555 1602,565" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1570,565 1635,565" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1602" cy="565" r="4" fill="#006400"/>
+<line x1="1570" y1="565" x2="1570" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1570" y1="625" x2="1570" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1562" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1584" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R18</text>
+<text x="1584" y="616" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1570" y1="645" x2="1570" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1558,670 1582,670 1570,695" fill="#80ff80" stroke="#7a0000" stroke-width="2"/>
+<line x1="1558" y1="695" x2="1582" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1570" y1="695" x2="1570" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1582" y1="673" x2="1592" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1592,665 1586,666 1590,670" fill="#7a0000"/>
+<line x1="1582" y1="685" x2="1592" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1592,677 1586,678 1590,682" fill="#7a0000"/>
+<text x="1596" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D6</text>
+<text x="1596" y="706" font-size="12" text-anchor="start" fill="#000080">зел.</text>
+<polyline points="1570,725 1570,740" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1635" y1="565" x2="1635" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1635" y1="625" x2="1635" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1627" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1649" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R19</text>
+<text x="1649" y="616" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1635" y1="645" x2="1635" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1623,670 1647,670 1635,695" fill="#80ff80" stroke="#7a0000" stroke-width="2"/>
+<line x1="1623" y1="695" x2="1647" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1635" y1="695" x2="1635" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1647" y1="673" x2="1657" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1657,665 1651,666 1655,670" fill="#7a0000"/>
+<line x1="1647" y1="685" x2="1657" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1657,677 1651,678 1655,682" fill="#7a0000"/>
+<text x="1661" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D7</text>
+<text x="1661" y="706" font-size="12" text-anchor="start" fill="#000080">зел.</text>
+<polyline points="1635,725 1635,740" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1570,740 1635,740" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1602" cy="740" r="4" fill="#006400"/>
+<line x1="1562" y1="790" x2="1580" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1580" y1="774" x2="1580" y2="806" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="772" x2="1587" y2="784" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="784" x2="1587" y2="796" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="796" x2="1587" y2="808" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="778" x2="1602" y2="778" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="778" x2="1602" y2="760" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="802" x2="1602" y2="802" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="802" x2="1602" y2="820" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="790" x2="1602" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="790" x2="1602" y2="802" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1587,790 1595,785 1595,795" fill="#7a0000"/>
+<circle cx="1592" cy="790" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1624" y="786" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q3</text>
+<text x="1624" y="801" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1602,740 1602,760" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1602,820 1602,850" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1590" y1="850" x2="1614" y2="850" stroke="#7a0000" stroke-width="2"/>
+<line x1="1594" y1="855" x2="1610" y2="855" stroke="#7a0000" stroke-width="2"/>
+<line x1="1598" y1="860" x2="1606" y2="860" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1562,790 1552,790" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1552" cy="790" r="4" fill="#006400"/>
+<line x1="1552" y1="790" x2="1552" y2="810" stroke="#7a0000" stroke-width="2"/>
+<line x1="1552" y1="850" x2="1552" y2="870" stroke="#7a0000" stroke-width="2"/>
+<rect x="1544" y="810" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1566" y="826" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R21</text>
+<text x="1566" y="841" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1552,870 1552,880" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1540" y1="880" x2="1564" y2="880" stroke="#7a0000" stroke-width="2"/>
+<line x1="1544" y1="885" x2="1560" y2="885" stroke="#7a0000" stroke-width="2"/>
+<line x1="1548" y1="890" x2="1556" y2="890" stroke="#7a0000" stroke-width="2"/>
+<line x1="1472" y1="790" x2="1492" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1532" y1="790" x2="1552" y2="790" stroke="#7a0000" stroke-width="2"/>
+<rect x="1492" y="782" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1512" y="776" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R20</text>
+<text x="1512" y="814" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1472,790 1462,790" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1462,790 1454,781 1417.6,781 1417.6,799 1454,799" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1421.6" y="794" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED2</text>
+<line x1="1870" y1="555" x2="1894" y2="555" stroke="#b00000" stroke-width="3"/>
+<text x="1882" y="549" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1882,555 1882,565" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1850,565 1915,565" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1882" cy="565" r="4" fill="#006400"/>
+<line x1="1850" y1="565" x2="1850" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1850" y1="625" x2="1850" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1842" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1864" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R22</text>
+<text x="1864" y="616" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1850" y1="645" x2="1850" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1838,670 1862,670 1850,695" fill="#ffff80" stroke="#7a0000" stroke-width="2"/>
+<line x1="1838" y1="695" x2="1862" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1850" y1="695" x2="1850" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1862" y1="673" x2="1872" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1872,665 1866,666 1870,670" fill="#7a0000"/>
+<line x1="1862" y1="685" x2="1872" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1872,677 1866,678 1870,682" fill="#7a0000"/>
+<text x="1876" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D8</text>
+<text x="1876" y="706" font-size="12" text-anchor="start" fill="#000080">жовт.</text>
+<polyline points="1850,725 1850,740" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1915" y1="565" x2="1915" y2="585" stroke="#7a0000" stroke-width="2"/>
+<line x1="1915" y1="625" x2="1915" y2="645" stroke="#7a0000" stroke-width="2"/>
+<rect x="1907" y="585" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1929" y="601" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R23</text>
+<text x="1929" y="616" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1915" y1="645" x2="1915" y2="670" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1903,670 1927,670 1915,695" fill="#ffff80" stroke="#7a0000" stroke-width="2"/>
+<line x1="1903" y1="695" x2="1927" y2="695" stroke="#7a0000" stroke-width="2"/>
+<line x1="1915" y1="695" x2="1915" y2="725" stroke="#7a0000" stroke-width="2"/>
+<line x1="1927" y1="673" x2="1937" y2="665" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1937,665 1931,666 1935,670" fill="#7a0000"/>
+<line x1="1927" y1="685" x2="1937" y2="677" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1937,677 1931,678 1935,682" fill="#7a0000"/>
+<text x="1941" y="691" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D9</text>
+<text x="1941" y="706" font-size="12" text-anchor="start" fill="#000080">жовт.</text>
+<polyline points="1915,725 1915,740" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1850,740 1915,740" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1882" cy="740" r="4" fill="#006400"/>
+<line x1="1842" y1="790" x2="1860" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1860" y1="774" x2="1860" y2="806" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="772" x2="1867" y2="784" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="784" x2="1867" y2="796" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="796" x2="1867" y2="808" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="778" x2="1882" y2="778" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="778" x2="1882" y2="760" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="802" x2="1882" y2="802" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="802" x2="1882" y2="820" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="790" x2="1882" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="790" x2="1882" y2="802" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1867,790 1875,785 1875,795" fill="#7a0000"/>
+<circle cx="1872" cy="790" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1904" y="786" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q4</text>
+<text x="1904" y="801" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1882,740 1882,760" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1882,820 1882,850" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1870" y1="850" x2="1894" y2="850" stroke="#7a0000" stroke-width="2"/>
+<line x1="1874" y1="855" x2="1890" y2="855" stroke="#7a0000" stroke-width="2"/>
+<line x1="1878" y1="860" x2="1886" y2="860" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1842,790 1832,790" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1832" cy="790" r="4" fill="#006400"/>
+<line x1="1832" y1="790" x2="1832" y2="810" stroke="#7a0000" stroke-width="2"/>
+<line x1="1832" y1="850" x2="1832" y2="870" stroke="#7a0000" stroke-width="2"/>
+<rect x="1824" y="810" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1846" y="826" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R25</text>
+<text x="1846" y="841" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1832,870 1832,880" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1820" y1="880" x2="1844" y2="880" stroke="#7a0000" stroke-width="2"/>
+<line x1="1824" y1="885" x2="1840" y2="885" stroke="#7a0000" stroke-width="2"/>
+<line x1="1828" y1="890" x2="1836" y2="890" stroke="#7a0000" stroke-width="2"/>
+<line x1="1752" y1="790" x2="1772" y2="790" stroke="#7a0000" stroke-width="2"/>
+<line x1="1812" y1="790" x2="1832" y2="790" stroke="#7a0000" stroke-width="2"/>
+<rect x="1772" y="782" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1792" y="776" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R24</text>
+<text x="1792" y="814" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1752,790 1742,790" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1742,790 1734,781 1697.6,781 1697.6,799 1734,799" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1701.6" y="794" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED3</text>
+<line x1="1310" y1="955" x2="1334" y2="955" stroke="#b00000" stroke-width="3"/>
+<text x="1322" y="949" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1322,955 1322,965" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1290,965 1355,965" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1322" cy="965" r="4" fill="#006400"/>
+<line x1="1290" y1="965" x2="1290" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1290" y1="1025" x2="1290" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1282" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1304" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R26</text>
+<text x="1304" y="1016" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1290" y1="1045" x2="1290" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1278,1070 1302,1070 1290,1095" fill="#8080ff" stroke="#7a0000" stroke-width="2"/>
+<line x1="1278" y1="1095" x2="1302" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1290" y1="1095" x2="1290" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1302" y1="1073" x2="1312" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1312,1065 1306,1066 1310,1070" fill="#7a0000"/>
+<line x1="1302" y1="1085" x2="1312" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1312,1077 1306,1078 1310,1082" fill="#7a0000"/>
+<text x="1316" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D10</text>
+<text x="1316" y="1106" font-size="12" text-anchor="start" fill="#000080">син.</text>
+<polyline points="1290,1125 1290,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1355" y1="965" x2="1355" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1355" y1="1025" x2="1355" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1347" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1369" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R27</text>
+<text x="1369" y="1016" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1355" y1="1045" x2="1355" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1343,1070 1367,1070 1355,1095" fill="#8080ff" stroke="#7a0000" stroke-width="2"/>
+<line x1="1343" y1="1095" x2="1367" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1355" y1="1095" x2="1355" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1367" y1="1073" x2="1377" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1377,1065 1371,1066 1375,1070" fill="#7a0000"/>
+<line x1="1367" y1="1085" x2="1377" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1377,1077 1371,1078 1375,1082" fill="#7a0000"/>
+<text x="1381" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D11</text>
+<text x="1381" y="1106" font-size="12" text-anchor="start" fill="#000080">син.</text>
+<polyline points="1355,1125 1355,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1290,1140 1355,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1322" cy="1140" r="4" fill="#006400"/>
+<line x1="1282" y1="1190" x2="1300" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1300" y1="1174" x2="1300" y2="1206" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1172" x2="1307" y2="1184" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1184" x2="1307" y2="1196" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1196" x2="1307" y2="1208" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1178" x2="1322" y2="1178" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="1178" x2="1322" y2="1160" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1202" x2="1322" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="1202" x2="1322" y2="1220" stroke="#7a0000" stroke-width="2"/>
+<line x1="1307" y1="1190" x2="1322" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1322" y1="1190" x2="1322" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1307,1190 1315,1185 1315,1195" fill="#7a0000"/>
+<circle cx="1312" cy="1190" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1344" y="1186" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q5</text>
+<text x="1344" y="1201" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1322,1140 1322,1160" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1322,1220 1322,1250" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1310" y1="1250" x2="1334" y2="1250" stroke="#7a0000" stroke-width="2"/>
+<line x1="1314" y1="1255" x2="1330" y2="1255" stroke="#7a0000" stroke-width="2"/>
+<line x1="1318" y1="1260" x2="1326" y2="1260" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1282,1190 1272,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1272" cy="1190" r="4" fill="#006400"/>
+<line x1="1272" y1="1190" x2="1272" y2="1210" stroke="#7a0000" stroke-width="2"/>
+<line x1="1272" y1="1250" x2="1272" y2="1270" stroke="#7a0000" stroke-width="2"/>
+<rect x="1264" y="1210" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1286" y="1226" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R29</text>
+<text x="1286" y="1241" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1272,1270 1272,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1260" y1="1280" x2="1284" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="1264" y1="1285" x2="1280" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="1268" y1="1290" x2="1276" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="1192" y1="1190" x2="1212" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1252" y1="1190" x2="1272" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="1212" y="1182" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1232" y="1176" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R28</text>
+<text x="1232" y="1214" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1192,1190 1182,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1182,1190 1174,1181 1137.6,1181 1137.6,1199 1174,1199" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1141.6" y="1194" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED4</text>
+<line x1="1590" y1="955" x2="1614" y2="955" stroke="#b00000" stroke-width="3"/>
+<text x="1602" y="949" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1602,955 1602,965" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1570,965 1635,965" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1602" cy="965" r="4" fill="#006400"/>
+<line x1="1570" y1="965" x2="1570" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1570" y1="1025" x2="1570" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1562" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1584" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R30</text>
+<text x="1584" y="1016" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1570" y1="1045" x2="1570" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1558,1070 1582,1070 1570,1095" fill="#f0f0f0" stroke="#7a0000" stroke-width="2"/>
+<line x1="1558" y1="1095" x2="1582" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1570" y1="1095" x2="1570" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1582" y1="1073" x2="1592" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1592,1065 1586,1066 1590,1070" fill="#7a0000"/>
+<line x1="1582" y1="1085" x2="1592" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1592,1077 1586,1078 1590,1082" fill="#7a0000"/>
+<text x="1596" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D12</text>
+<text x="1596" y="1106" font-size="12" text-anchor="start" fill="#000080">біл.</text>
+<polyline points="1570,1125 1570,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1635" y1="965" x2="1635" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1635" y1="1025" x2="1635" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1627" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1649" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R31</text>
+<text x="1649" y="1016" font-size="12" text-anchor="start" fill="#000080">100Ω</text>
+<line x1="1635" y1="1045" x2="1635" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1623,1070 1647,1070 1635,1095" fill="#f0f0f0" stroke="#7a0000" stroke-width="2"/>
+<line x1="1623" y1="1095" x2="1647" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1635" y1="1095" x2="1635" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1647" y1="1073" x2="1657" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1657,1065 1651,1066 1655,1070" fill="#7a0000"/>
+<line x1="1647" y1="1085" x2="1657" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1657,1077 1651,1078 1655,1082" fill="#7a0000"/>
+<text x="1661" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D13</text>
+<text x="1661" y="1106" font-size="12" text-anchor="start" fill="#000080">біл.</text>
+<polyline points="1635,1125 1635,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1570,1140 1635,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1602" cy="1140" r="4" fill="#006400"/>
+<line x1="1562" y1="1190" x2="1580" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1580" y1="1174" x2="1580" y2="1206" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1172" x2="1587" y2="1184" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1184" x2="1587" y2="1196" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1196" x2="1587" y2="1208" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1178" x2="1602" y2="1178" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="1178" x2="1602" y2="1160" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1202" x2="1602" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="1202" x2="1602" y2="1220" stroke="#7a0000" stroke-width="2"/>
+<line x1="1587" y1="1190" x2="1602" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1602" y1="1190" x2="1602" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1587,1190 1595,1185 1595,1195" fill="#7a0000"/>
+<circle cx="1592" cy="1190" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1624" y="1186" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q6</text>
+<text x="1624" y="1201" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1602,1140 1602,1160" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1602,1220 1602,1250" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1590" y1="1250" x2="1614" y2="1250" stroke="#7a0000" stroke-width="2"/>
+<line x1="1594" y1="1255" x2="1610" y2="1255" stroke="#7a0000" stroke-width="2"/>
+<line x1="1598" y1="1260" x2="1606" y2="1260" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1562,1190 1552,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1552" cy="1190" r="4" fill="#006400"/>
+<line x1="1552" y1="1190" x2="1552" y2="1210" stroke="#7a0000" stroke-width="2"/>
+<line x1="1552" y1="1250" x2="1552" y2="1270" stroke="#7a0000" stroke-width="2"/>
+<rect x="1544" y="1210" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1566" y="1226" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R33</text>
+<text x="1566" y="1241" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1552,1270 1552,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1540" y1="1280" x2="1564" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="1544" y1="1285" x2="1560" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="1548" y1="1290" x2="1556" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="1472" y1="1190" x2="1492" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1532" y1="1190" x2="1552" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="1492" y="1182" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1512" y="1176" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R32</text>
+<text x="1512" y="1214" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1472,1190 1462,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1462,1190 1454,1181 1417.6,1181 1417.6,1199 1454,1199" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1421.6" y="1194" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED5</text>
+<line x1="1870" y1="955" x2="1894" y2="955" stroke="#b00000" stroke-width="3"/>
+<text x="1882" y="949" font-size="13" text-anchor="middle" fill="#b00000" font-weight="bold">VSW</text>
+<polyline points="1882,955 1882,965" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1850,965 1915,965" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1882" cy="965" r="4" fill="#006400"/>
+<line x1="1850" y1="965" x2="1850" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1850" y1="1025" x2="1850" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1842" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1864" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R34</text>
+<text x="1864" y="1016" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1850" y1="1045" x2="1850" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1838,1070 1862,1070 1850,1095" fill="#ffc080" stroke="#7a0000" stroke-width="2"/>
+<line x1="1838" y1="1095" x2="1862" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1850" y1="1095" x2="1850" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1862" y1="1073" x2="1872" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1872,1065 1866,1066 1870,1070" fill="#7a0000"/>
+<line x1="1862" y1="1085" x2="1872" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1872,1077 1866,1078 1870,1082" fill="#7a0000"/>
+<text x="1876" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D14</text>
+<text x="1876" y="1106" font-size="12" text-anchor="start" fill="#000080">помар.</text>
+<polyline points="1850,1125 1850,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1915" y1="965" x2="1915" y2="985" stroke="#7a0000" stroke-width="2"/>
+<line x1="1915" y1="1025" x2="1915" y2="1045" stroke="#7a0000" stroke-width="2"/>
+<rect x="1907" y="985" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1929" y="1001" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R35</text>
+<text x="1929" y="1016" font-size="12" text-anchor="start" fill="#000080">150Ω</text>
+<line x1="1915" y1="1045" x2="1915" y2="1070" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1903,1070 1927,1070 1915,1095" fill="#ffc080" stroke="#7a0000" stroke-width="2"/>
+<line x1="1903" y1="1095" x2="1927" y2="1095" stroke="#7a0000" stroke-width="2"/>
+<line x1="1915" y1="1095" x2="1915" y2="1125" stroke="#7a0000" stroke-width="2"/>
+<line x1="1927" y1="1073" x2="1937" y2="1065" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1937,1065 1931,1066 1935,1070" fill="#7a0000"/>
+<line x1="1927" y1="1085" x2="1937" y2="1077" stroke="#7a0000" stroke-width="1.5"/>
+<polygon points="1937,1077 1931,1078 1935,1082" fill="#7a0000"/>
+<text x="1941" y="1091" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">D15</text>
+<text x="1941" y="1106" font-size="12" text-anchor="start" fill="#000080">помар.</text>
+<polyline points="1915,1125 1915,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1850,1140 1915,1140" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1882" cy="1140" r="4" fill="#006400"/>
+<line x1="1842" y1="1190" x2="1860" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1860" y1="1174" x2="1860" y2="1206" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1172" x2="1867" y2="1184" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1184" x2="1867" y2="1196" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1196" x2="1867" y2="1208" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1178" x2="1882" y2="1178" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="1178" x2="1882" y2="1160" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1202" x2="1882" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="1202" x2="1882" y2="1220" stroke="#7a0000" stroke-width="2"/>
+<line x1="1867" y1="1190" x2="1882" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1882" y1="1190" x2="1882" y2="1202" stroke="#7a0000" stroke-width="2"/>
+<polygon points="1867,1190 1875,1185 1875,1195" fill="#7a0000"/>
+<circle cx="1872" cy="1190" r="24" fill="none" stroke="#7a0000" stroke-width="1.5"/>
+<text x="1904" y="1186" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">Q7</text>
+<text x="1904" y="1201" font-size="12" text-anchor="start" fill="#000080">AO3400 (N)</text>
+<polyline points="1882,1140 1882,1160" fill="none" stroke="#006400" stroke-width="2"/>
+<polyline points="1882,1220 1882,1250" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1870" y1="1250" x2="1894" y2="1250" stroke="#7a0000" stroke-width="2"/>
+<line x1="1874" y1="1255" x2="1890" y2="1255" stroke="#7a0000" stroke-width="2"/>
+<line x1="1878" y1="1260" x2="1886" y2="1260" stroke="#7a0000" stroke-width="2"/>
+<polyline points="1842,1190 1832,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<circle cx="1832" cy="1190" r="4" fill="#006400"/>
+<line x1="1832" y1="1190" x2="1832" y2="1210" stroke="#7a0000" stroke-width="2"/>
+<line x1="1832" y1="1250" x2="1832" y2="1270" stroke="#7a0000" stroke-width="2"/>
+<rect x="1824" y="1210" width="16" height="40" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1846" y="1226" font-size="13" text-anchor="start" fill="#000000" font-weight="bold">R37</text>
+<text x="1846" y="1241" font-size="12" text-anchor="start" fill="#000080">100k</text>
+<polyline points="1832,1270 1832,1280" fill="none" stroke="#006400" stroke-width="2"/>
+<line x1="1820" y1="1280" x2="1844" y2="1280" stroke="#7a0000" stroke-width="2"/>
+<line x1="1824" y1="1285" x2="1840" y2="1285" stroke="#7a0000" stroke-width="2"/>
+<line x1="1828" y1="1290" x2="1836" y2="1290" stroke="#7a0000" stroke-width="2"/>
+<line x1="1752" y1="1190" x2="1772" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<line x1="1812" y1="1190" x2="1832" y2="1190" stroke="#7a0000" stroke-width="2"/>
+<rect x="1772" y="1182" width="40" height="16" fill="#ffffe0" stroke="#7a0000" stroke-width="2"/>
+<text x="1792" y="1176" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">R36</text>
+<text x="1792" y="1214" font-size="12" text-anchor="middle" fill="#000080">100Ω</text>
+<polyline points="1752,1190 1742,1190" fill="none" stroke="#006400" stroke-width="2"/>
+<polygon points="1742,1190 1734,1181 1697.6,1181 1697.6,1199 1734,1199" fill="#fff4cc" stroke="#806000" stroke-width="1.5"/>
+<text x="1701.6" y="1194" font-size="12" text-anchor="start" fill="#604000" font-weight="bold">LED6</text>
+<text x="1130" y="1318" font-size="11" text-anchor="start" fill="#444">Аноди LED від VSW (3.0–4.7 В). Струм ≈ 10–15 мА на світлодіод. Ключі AO3400 керуються ШІМ 5 кГц від ESP32-C3.</text>
+<rect x="1300" y="1345" width="670" height="135" fill="#f8f8ff" stroke="#000" stroke-width="2"/>
+<line x1="1300" y1="1390" x2="1970" y2="1390" stroke="#000" stroke-width="1.5"/>
+<line x1="1300" y1="1435" x2="1970" y2="1435" stroke="#000" stroke-width="1.5"/>
+<line x1="1720" y1="1390" x2="1720" y2="1480" stroke="#000" stroke-width="1.5"/>
+<text x="1310" y="1375" font-size="18" text-anchor="start" fill="#000" font-weight="bold">Ялинка — світлодіодна ялинка з ESP32-C3</text>
+<text x="1310" y="1418" font-size="14" text-anchor="start" fill="#000">Автор: Тесля М.М., група Б-172-24-1-ТК</text>
+<text x="1310" y="1463" font-size="13" text-anchor="start" fill="#000">Схема електрична принципова, ред. 1.0</text>
+<text x="1730" y="1418" font-size="14" text-anchor="start" fill="#000">Дата: 27.11.2026</text>
+<text x="1730" y="1463" font-size="14" text-anchor="start" fill="#000">СКБ «СКАЙ» · Аркуш 1/1</text>
+<text x="40" y="1365" font-size="12" text-anchor="start" fill="#333">Кола з однаковими мітками (VBUS, VBAT, VSW, +3V3, LED1…LED6, USB_D±, LDR_ADC, VBAT_ADC, EN, BOOT, CHRG, STDBY) з'єднані між собою.</text>
+<text x="40" y="1385" font-size="12" text-anchor="start" fill="#333">VSYS — після автоматичного вибору джерела; VSW — після вимикача SW1.</text>
+</svg>
